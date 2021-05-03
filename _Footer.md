@@ -1,0 +1,1 @@
+https://github.com/yeji12/Team_MiniProject_5.wiki.git
